@@ -1,0 +1,9 @@
+# Data, caches, results and models (downloaded or created by the notebooks)
+primia_fl/
+fl_work/
+*.pt
+*.tmp
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/

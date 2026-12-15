@@ -1,0 +1,14 @@
+# Pinned as in the notebooks' install cell
+flwr[simulation]==1.41.0
+opacus==1.6.0
+albumentationsx==2.5.1
+# Preinstalled on Colab
+torch
+torchvision
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+opencv-python
+jupyter
